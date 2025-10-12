@@ -1,4 +1,4 @@
-public class Start {
+public class tipiPrimitivi1 {
     public static void main(String[] args) {
         double baseTriangle = 6.4; //Base del triangolo
         double heightTriangle = 7.5; //Altezza del triangolo
