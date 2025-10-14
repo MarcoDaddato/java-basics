@@ -9,7 +9,6 @@ public class IfStatement2 {
             System.out.println("Do you want to continue? no to stop ->");
             String answer = scanner.nextLine();
             if(answer.equals("no")){
-                scanner.close();
                 break;
             }
         }
